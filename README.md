@@ -368,6 +368,8 @@ HTML                     1 repo              ░░░░░░░░░░░�
 
 ---
 
+[![Suyog Bhise profile views](https://u8views.com/api/v1/github/profiles/55634712/views/day-week-month-total-count.svg)](https://u8views.com/github/Suyog5300)
+
 ## 📫 Let's Connect
 
 <div align="center">
